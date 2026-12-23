@@ -2,7 +2,7 @@
 
 Design engineer. I take vague business requests through discovery to working React and TypeScript apps, directing AI coding agents and checking what they build.
 
-I'm a Solutions Engineer at Platinum Logic. Before that, I spent four years building reports and apps in Oracle APEX for a company with 80+ branches.
+I'm a Solutions Engineer at Platinum Logic. Before that, I spent four years building reports and apps in Oracle APEX for Blue Bell Creameries by managing the databases of over 80+ branches.
 
 ## Selected work
 
