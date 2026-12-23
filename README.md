@@ -1,16 +1,17 @@
-## Hi there 👋
+# Kristopher Kindt
 
-<!--
-**kkindt/kkindt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Design engineer. I take vague business requests through discovery to working React and TypeScript apps, directing AI coding agents and checking what they build.
 
-Here are some ideas to get you started:
+I'm a Solutions Engineer at Platinum Logic. Before that, I spent four years building reports and apps in Oracle APEX for a company with 80+ branches.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+All three use invented data. Most of the code was written by Claude Code under my direction, and each repository says how it was checked.
+
+| Project | What it shows |
+| --- | --- |
+| [Report Request Desk](https://github.com/kkindt/Report-Request-Desk) | An accessible React component library with Storybook, proven in a four-role approval workflow. [Demo](https://report-request-desk.vercel.app) · [Storybook](https://report-request-desk.vercel.app/storybook/) |
+| [Request to Prototype](https://github.com/kkindt/Request-to-Prototype) | One vague request taken through discovery and a brief to a working delivery tracker with an API and database, plus a log of what the AI generated. [Demo](https://request-to-prototype.kristopher-kindt.workers.dev) |
+| [Branch Performance Explorer](https://github.com/kkindt/Branch-Performance-Explorer) | A multi-branch revenue and KPI report with hand-built SVG charts, where each role's permissions shape the data. [Demo](https://branch-performance-explorer.netlify.app) |
+
+[LinkedIn](https://www.linkedin.com/in/kristopher-kindt)
